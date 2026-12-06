@@ -1,0 +1,5 @@
+# Core application and frontend practice ownership
+/src/app.py @pingg241
+/src/backend/database.py @pingg241
+/src/backend/routers/auth.py @pingg241
+/src/static/ @pingg241
